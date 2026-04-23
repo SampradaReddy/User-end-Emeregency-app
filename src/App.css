@@ -1,0 +1,22 @@
+.cabinet-grotesk {
+  font-family: 'Cabinet Grotesk', sans-serif;
+}
+
+.ibm-plex {
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+#qr-reader {
+  width: 100%;
+  border: 4px solid #0A0A0A;
+}
+
+#qr-reader video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#qr-reader__dashboard_section {
+  display: none;
+}
